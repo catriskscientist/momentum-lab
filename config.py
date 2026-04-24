@@ -154,8 +154,8 @@ DEFAULTS = {
     "transaction_cost": 0.001,
 
     # Backtest window
-    "start_date": "2010-01-01",
-    "end_date":   "2024-12-31",
+    "start_date": "2006-01-01",
+    "end_date":   "2025-12-31",
 
     # Benchmarks
     "benchmarks": ["SPY Buy & Hold", "60/40 SPY-AGG"],
